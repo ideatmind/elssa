@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "858049212193",
+    "project_id": "elssa-bb36b",
+    "storage_bucket": "elssa-bb36b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858049212193:android:6f9a56e32fe907a7641860",
+        "android_client_info": {
+          "package_name": "com.example.elssa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAW0vQG4YANv-PW5nQiYNdNQykqvrDZB7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
